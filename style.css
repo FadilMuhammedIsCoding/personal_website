@@ -1,23 +1,87 @@
+@import url(https://fonts.google.com/specimen/Saira?query=saira&preview.script=Latn);
+
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Saira', sans-serif;
+}
+
 button {
     color: black;
     background-color: red
 }
 
 header {
+    position: fixed;
+    display: flex;
     background-color: black;
-    padding-left: 30px;
-    padding-top: 30px;
-    padding-bottom: 30px;
+    padding: 30px;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+footer {
+    display: flex;
+    margin-top: auto;
+    background-color: black;
+    padding: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.heading-container {
+    justify-items: right;
+    padding-left: 60px;
 }
 
 .heading-main {
     font-size: 60px;
-    text-align: left;
+    margin: 0%;
     color: white;
 }
 
-.link {
+.nav-links {
     font-size: 20px;
     text-align: right;
     color: white;
+    padding-right: 60px;
+    word-spacing: 20px;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+}
+
+.small-info {
+    color: white;
+    margin: 0%;
+    font-size: 15px;
+}
+
+.text-blurb {
+    word-wrap: break-word;
+    background-color: black;
+    border-radius: 30px;
+    text-align: left;
+    padding: 30px;
+    width: 50%;
+    color: white;
+}
+
+.quote {
+    text-align: center;
+    padding: 500px;
+}
+
+.about {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
 }
