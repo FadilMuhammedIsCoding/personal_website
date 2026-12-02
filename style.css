@@ -1,0 +1,23 @@
+button {
+    color: black;
+    background-color: red
+}
+
+header {
+    background-color: black;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.heading-main {
+    font-size: 60px;
+    text-align: left;
+    color: white;
+}
+
+.link {
+    font-size: 20px;
+    text-align: right;
+    color: white;
+}
